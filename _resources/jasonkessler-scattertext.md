@@ -9,8 +9,8 @@ link: https://github.com/JasonKessler/scattertext
 source: github-auto
 tags: ["computational-social-science", "d3", "eda", "exploratory-data-analysis", "japanese-language", "machine-learning"]
 permalink: /resources/jasonkessler-scattertext/
-stars: 2351
-last_updated: 2026-11-29
+stars: 2352
+last_updated: 2026-12-01
 license: "Apache-2.0"
 ---
 ## scattertext (JasonKessler)
