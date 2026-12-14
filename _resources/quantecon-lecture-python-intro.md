@@ -9,8 +9,8 @@ link: https://github.com/QuantEcon/lecture-python-intro
 source: github-auto
 tags: ["computational", "economics"]
 permalink: /resources/quantecon-lecture-python-intro/
-stars: 71
-last_updated: 2026-12-02
+stars: 72
+last_updated: 2026-12-12
 license: ""
 ---
 ## lecture-python-intro (QuantEcon)
