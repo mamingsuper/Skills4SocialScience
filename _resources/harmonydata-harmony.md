@@ -9,8 +9,8 @@ link: https://github.com/harmonydata/harmony
 source: github-auto
 tags: ["ai", "data-harmonization", "data-science", "depression", "embedding", "embeddings"]
 permalink: /resources/harmonydata-harmony/
-stars: 67
-last_updated: 2026-10-23
+stars: 68
+last_updated: 2026-12-23
 license: "MIT"
 ---
 ## harmony (harmonydata)
