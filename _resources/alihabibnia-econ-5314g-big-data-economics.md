@@ -9,8 +9,8 @@ link: https://github.com/AliHabibnia/ECON_5314G_Big_Data_Economics
 source: github-auto
 tags: []
 permalink: /resources/alihabibnia-econ-5314g-big-data-economics/
-stars: 32
-last_updated: 2026-12-28
+stars: 33
+last_updated: 2027-01-01
 license: "MIT"
 ---
 ## ECON_5314G_Big_Data_Economics (AliHabibnia)
